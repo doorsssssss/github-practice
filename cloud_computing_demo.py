@@ -64,6 +64,8 @@ class CloudComputingDemo:
             print(point)
         
         print("\n" + "=" * 50)
+        # 调用新增功能
+        additional_feature()
         print("实验完成！")
         print("=" * 50)
 
@@ -77,3 +79,23 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+def additional_feature():
+    """新增功能：计算阶乘"""
+    print("\n" + "-" * 50)
+    print("新增功能：阶乘计算")
+    print("-" * 50)
+    
+    def factorial(n):
+        if n <= 1:
+            return 1
+        return n * factorial(n-1)
+    
+    for i in range(1, 6):
+        print(f"{i}! = {factorial(i)}")
+    
+    print("-" * 50)
+
+# 在 run_demo 方法中添加调用
+# 找到 demo.run_demo() 并在最后添加：
+# additional_feature()
